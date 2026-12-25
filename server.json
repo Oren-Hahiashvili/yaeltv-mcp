@@ -1,13 +1,1 @@
-{
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.Oren-Hahiashvili/yaeltv-studio",
-  "description": "Create video ads from templates and check render status. OAuth or API key; free credits.",
-  "version": "1.0.0",
-  "websiteUrl": "https://yael.tv/creators",
-  "remotes": [
-    {
-      "type": "streamable-http",
-      "url": "https://studio.yael.tv/api/mcp"
-    }
-  ]
-}
+{"$schema":"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json","name":"io.github.Oren-Hahiashvili/yaeltv-studio","description":"Search and fetch YaelTV stories and episodes (open, no sign-in). Video studio: studio.yael.tv","version":"1.0.1","websiteUrl":"https://yael.tv/creators","remotes":[{"type":"streamable-http","url":"https://yael.tv/mcp"}]}
